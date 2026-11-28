@@ -323,3 +323,612 @@ button.secondary,.rank-buttons button,.scope button{background:#fff;color:#4e305
   font-size: 0.79rem !important;
   line-height: 1.5;
 }
+
+
+/* ==================================================
+   COMMUNITY IN PUBLIC — DIGITAL DESIGN SYSTEM
+   Little Jamaica Planning Framework Tool
+   ================================================== */
+
+
+/* BRAND COLOURS AND SHARED DESIGN TOKENS */
+
+:root {
+  --cip-orange: #F37721;
+  --cip-action: #A64B12;
+  --cip-action-hover: #843B0E;
+  --cip-ink: #232234;
+  --cip-muted: #5F5C65;
+  --cip-tint: #FFF2E8;
+  --cip-grey: #F7F7F7;
+  --cip-border: #E3E0DC;
+  --cip-control-border: #93877F;
+  --cip-white: #FFFFFF;
+  --cip-positive: #376E57;
+  --cip-negative: #973951;
+  --cip-radius: 8px;
+
+  background: var(--cip-white);
+  color: var(--cip-ink);
+  font-family: Inter, system-ui, -apple-system,
+    "Segoe UI", Arial, sans-serif;
+}
+
+
+/* TYPOGRAPHY */
+
+h1, h2, h3, h4 {
+  color: var(--cip-ink);
+  letter-spacing: -0.015em;
+}
+
+.lead h1 {
+  color: var(--cip-action);
+  font-weight: 750;
+}
+
+.eyebrow,
+.kicker,
+.sidebar h3 {
+  color: var(--cip-action);
+  font-weight: 750;
+  letter-spacing: 0.10em;
+}
+
+.lead p,
+.panel-head p,
+.subpanel > p,
+.help,
+.save-state,
+.rank-item p,
+.topic-tile p,
+.topic-tile details,
+.topic-browser-body > p,
+.topic-browser-body details,
+.topic-browser-body > small,
+.topic-subject,
+.breakdowns > p,
+.breakdown-table tbody th small {
+  color: var(--cip-muted);
+}
+
+
+/* LINKS */
+
+a,
+.framework-link,
+.privacy summary,
+.outcome-expand summary,
+.topic-browser-body summary,
+.topic-tile details summary {
+  color: var(--cip-action);
+  text-underline-offset: 3px;
+}
+
+a:hover,
+.framework-link:hover {
+  color: var(--cip-action-hover);
+}
+
+
+/* COMMUNITY IN PUBLIC HEADER */
+
+.sitehead {
+  background: var(--cip-white);
+  color: var(--cip-ink);
+  border-bottom: 1px solid var(--cip-border);
+}
+
+.brand,
+.mark {
+  color: var(--cip-orange);
+}
+
+.tagline {
+  color: var(--cip-muted);
+}
+
+.cip-brand {
+  display: inline-block;
+  margin-bottom: 14px;
+  color: var(--cip-action);
+  font-size: 0.85rem;
+  font-weight: 750;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+}
+
+
+/* SURVEY STATUS */
+
+.statusbar {
+  background: var(--cip-tint);
+  color: var(--cip-action-hover);
+  border-bottom: 1px solid var(--cip-border);
+}
+
+
+/* PRIMARY BUTTONS */
+
+button.primary,
+.topic-add {
+  background: var(--cip-action);
+  border: 2px solid var(--cip-action);
+  color: white;
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+button.primary:hover:not(:disabled),
+.topic-add:hover:not(:disabled) {
+  background: var(--cip-action-hover);
+  border-color: var(--cip-action-hover);
+}
+
+
+/* SECONDARY BUTTONS */
+
+button.secondary,
+.scope button {
+  background: white;
+  color: var(--cip-action);
+  border: 1px solid var(--cip-action);
+  border-radius: 999px;
+  font-weight: 650;
+}
+
+button.secondary:hover:not(:disabled),
+.scope button:hover:not(:disabled) {
+  background: var(--cip-tint);
+}
+
+.scope button[aria-pressed=true] {
+  background: var(--cip-action);
+  border-color: var(--cip-action);
+  color: white;
+}
+
+.rank-buttons button,
+.topic-move-arrows button,
+.selection-current button,
+.review-demotions button,
+.topic-browser-pins button {
+  background: white;
+  color: var(--cip-action);
+  border: 1px solid var(--cip-control-border);
+  border-radius: 6px;
+}
+
+.rank-buttons button:hover:not(:disabled),
+.topic-move-arrows button:hover:not(:disabled),
+.selection-current button:hover:not(:disabled),
+.review-demotions button:hover:not(:disabled),
+.topic-browser-pins button:hover:not(:disabled) {
+  background: var(--cip-tint);
+}
+
+
+/* ACCESSIBLE KEYBOARD FOCUS */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible,
+summary:focus-visible,
+.priority-editor .priority-table select:focus-visible,
+.topic-move-arrows button:focus-visible,
+.priority-topic button:focus-visible {
+  outline: 3px solid var(--cip-action);
+  outline-offset: 3px;
+}
+
+
+/* MAIN PANELS AND CARDS */
+
+.sidebar,
+.mainpanel,
+.subpanel,
+.rank-item,
+.topic-tile,
+.topic-browser-row,
+.outcome-expand,
+.compare-item,
+.full-breakdown,
+.breakdowns,
+.breakdown-scroll {
+  background: white;
+  border-color: var(--cip-border);
+  border-radius: var(--cip-radius);
+  box-shadow: none;
+}
+
+.panel-head,
+.panel-actions,
+.privacy {
+  border-color: var(--cip-border);
+}
+
+
+/* SURVEY NAVIGATION */
+
+#steps button {
+  color: var(--cip-ink);
+  border-radius: 6px;
+}
+
+#steps button span {
+  color: var(--cip-muted);
+}
+
+#steps button.current {
+  background: var(--cip-tint);
+  color: var(--cip-action-hover);
+  border-left: 4px solid var(--cip-orange);
+}
+
+#steps button.current span {
+  color: var(--cip-action-hover);
+}
+
+#steps button:hover:not(:disabled):not(.current) {
+  background: var(--cip-grey);
+}
+
+
+/* PLANNING AREA AND OUTCOME RANKINGS */
+
+.rank-number,
+.topic-id,
+.lane-count {
+  background: var(--cip-tint);
+  color: var(--cip-action-hover);
+  border-radius: 6px;
+}
+
+.drag-handle {
+  color: var(--cip-action);
+}
+
+.rank-item.drag-over {
+  border-color: var(--cip-action);
+  background: var(--cip-tint);
+  box-shadow: 0 0 0 2px var(--cip-orange);
+}
+
+
+/* TOPIC SELECTION */
+
+.selection-intro {
+  background: var(--cip-tint);
+  border-radius: var(--cip-radius);
+}
+
+.selection-intro p {
+  color: var(--cip-muted);
+}
+
+.selection-counter {
+  color: var(--cip-action);
+  background: white;
+}
+
+.topic-proposed,
+.priority-topic .topic-proposed {
+  color: var(--cip-muted);
+}
+
+.topic-tile.chosen {
+  border: 2px solid var(--cip-action);
+  background: var(--cip-tint);
+}
+
+.topic-tile .pick {
+  border: 1px solid var(--cip-action);
+  border-radius: 6px;
+  background: white;
+  color: var(--cip-action);
+}
+
+.topic-tile .pick:hover:not(:disabled):not(.picked) {
+  background: var(--cip-tint);
+}
+
+.topic-tile .pick.picked {
+  background: var(--cip-action);
+  border-color: var(--cip-action);
+  color: white;
+}
+
+
+/* THREE EXPECTED COMMUNITY IMPACT GROUPS */
+
+.priority-lane,
+.priority-drop-zone {
+  border: 1px solid var(--cip-border);
+  border-radius: var(--cip-radius);
+  background: white;
+}
+
+/* High Expected Impact */
+
+.priority-lane-0,
+.priority-drop-zone[data-priority-zone="0"] {
+  background: var(--cip-tint);
+  border-color: #E5B897;
+  border-left: 4px solid var(--cip-orange);
+}
+
+/* Moderate Expected Impact */
+
+.priority-lane-1,
+.priority-drop-zone[data-priority-zone="1"] {
+  background: white;
+  border-color: var(--cip-border);
+  border-left: 4px solid #AAA5A0;
+}
+
+/* Lower Expected Impact */
+
+.priority-lane-2,
+.priority-drop-zone[data-priority-zone="2"] {
+  background: var(--cip-grey);
+  border-color: var(--cip-border);
+  border-left: 4px solid #D2CECA;
+}
+
+.priority-lane-header h3,
+.priority-drop-zone h4 {
+  color: var(--cip-ink);
+}
+
+.priority-lane-header p,
+.priority-drop-zone h4 small {
+  color: var(--cip-muted);
+}
+
+.priority-lane-0 .lane-count {
+  background: var(--cip-action);
+  color: white;
+}
+
+.priority-lane-1 .lane-count,
+.priority-lane-2 .lane-count {
+  background: #EEECE9;
+  color: var(--cip-ink);
+}
+
+.priority-topic {
+  background: white;
+}
+
+.priority-topic.topic-drop-target {
+  border-color: var(--cip-action);
+  box-shadow: 0 0 0 3px #E5B897;
+  background: var(--cip-tint);
+}
+
+.priority-lane.topic-zone-target {
+  border-color: var(--cip-action);
+  box-shadow: 0 0 0 3px #E5B897;
+}
+
+.priority-drop-zone.is-drop-target {
+  background: var(--cip-tint);
+  border: 2px dashed var(--cip-action);
+}
+
+/* Keep the active drop indication visible */
+
+.priority-drop-zone[data-priority-zone].is-drop-target {
+  background: var(--cip-tint);
+  border: 2px dashed var(--cip-action);
+}
+
+.drop-prompt {
+  background: white;
+  border-color: var(--cip-control-border);
+  color: var(--cip-muted);
+}
+
+
+/* PRIORITY EDITOR */
+
+.priority-editor .priority-counts {
+  background: var(--cip-tint);
+  border-color: var(--cip-border);
+  color: var(--cip-action-hover);
+}
+
+.priority-editor .priority-table select {
+  background: white;
+  border-color: var(--cip-control-border);
+  color: var(--cip-ink);
+  border-radius: 6px;
+}
+
+
+/* FRAMEWORK COMPARISON CARDS */
+
+.score-feature {
+  background: var(--cip-tint);
+  border-radius: var(--cip-radius);
+}
+
+.score-feature strong {
+  color: var(--cip-action);
+}
+
+.score-row {
+  background: white;
+  border-color: var(--cip-border);
+  border-radius: var(--cip-radius);
+}
+
+/* Highlight Little Jamaica as the reference plan */
+
+.score-row.home-score {
+  background: var(--cip-tint);
+  border-color: #E5B897;
+}
+
+.score-row strong,
+.score-rank {
+  color: var(--cip-ink);
+}
+
+.score-name small,
+.score-lead,
+.score-support,
+.score-pending {
+  color: var(--cip-muted);
+}
+
+
+/* ANALYTICAL SCORE BARS */
+
+.score-track,
+.relative-track {
+  background: #EEECE9;
+}
+
+.score-track i {
+  background: var(--cip-action);
+}
+
+.relative-track .zero-axis {
+  background: var(--cip-muted);
+}
+
+/* Preserve the meaning of positive and negative scores */
+
+.relative-track .positive-bar {
+  background: var(--cip-positive);
+}
+
+.relative-track .negative-bar {
+  background: var(--cip-negative);
+}
+
+.delta-positive {
+  color: var(--cip-positive) !important;
+}
+
+.delta-negative {
+  color: var(--cip-negative) !important;
+}
+
+
+/* PLANNING AREA AND OUTCOME COMPARISON TABLES */
+
+th,
+td {
+  border-bottom-color: var(--cip-border);
+}
+
+th {
+  color: var(--cip-ink);
+}
+
+.breakdown-table thead th {
+  background: var(--cip-grey);
+  color: var(--cip-ink);
+}
+
+.breakdown-table .reference-cell {
+  background: var(--cip-tint);
+  color: var(--cip-action-hover);
+}
+
+.breakdown-section h4 {
+  color: var(--cip-ink);
+}
+
+
+/* COMMUNITY PRIORITY COMPARISONS */
+
+.community-status {
+  background: var(--cip-tint);
+  color: var(--cip-ink);
+  border-radius: var(--cip-radius);
+}
+
+.compare-item {
+  background: white;
+}
+
+.compare-item strong {
+  color: var(--cip-ink);
+}
+
+.compare-bars > div {
+  color: var(--cip-muted);
+}
+
+/* Orange: individual respondent's assessment */
+
+.compare-bars i {
+  background: var(--cip-action);
+}
+
+/* Charcoal grey: community average */
+
+.compare-bars i.average {
+  background: #777682;
+}
+
+
+/* FORMS AND PARTICIPATION QUESTIONS */
+
+.email-input,
+.search,
+textarea {
+  background: white;
+  border-color: var(--cip-control-border);
+  color: var(--cip-ink);
+  border-radius: 6px;
+}
+
+.email-input {
+  color: var(--cip-ink) !important;
+  -webkit-text-fill-color: var(--cip-ink);
+}
+
+.email-input:-webkit-autofill {
+  -webkit-text-fill-color: var(--cip-ink) !important;
+}
+
+.connections input,
+.consent input {
+  accent-color: var(--cip-action);
+}
+
+.field-label,
+.consent legend {
+  color: var(--cip-ink);
+}
+
+
+/* FOOTER */
+
+.footer {
+  background: var(--cip-ink);
+  color: white;
+}
+
+.footer a {
+  color: white;
+}
+
+
+/* INDEPENDENT ENGAGEMENT DISCLAIMER */
+
+.survey-disclaimer {
+  font-size: 0.79rem !important;
+  line-height: 1.5;
+  color: var(--cip-muted);
+}
+
+
+/* END — COMMUNITY IN PUBLIC DESIGN SYSTEM */
+
